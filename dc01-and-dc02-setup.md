@@ -13,7 +13,7 @@
 * enter 4 to get to main menu
 * set hostname by entering 2
 
-**IP Address
+**IP Address**
 * dc01: 10.0.17.72
 * dc02: 10.0.17.73
 * Subnet: 255.255.255.0
