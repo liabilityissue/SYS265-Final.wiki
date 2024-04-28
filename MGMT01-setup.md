@@ -17,4 +17,4 @@ Didn't have any ADDS tools/config - Added RSAT AD DS Tools, fixed issue where we
 Didn't have access to DNS Manager - Added DNS Manager tool, fixed issue where we couldn't access the lookup zones and additional configs. (Had to do it manually via cmd prompt prior).
 
 **IP Addresses**
-* MGMT01:172.16.1.14 
+* MGMT01 - 172.16.1.14 
