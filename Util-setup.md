@@ -6,4 +6,4 @@
 * hostnamectl set-hostname name
 
 **ip addresses**
-* 10.0.17.68
+* 172.16.1.23
