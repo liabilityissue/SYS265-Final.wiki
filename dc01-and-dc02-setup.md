@@ -14,6 +14,6 @@
 * set hostname by entering 2
 
 **IP Address**
-* dc01: 10.0.17.72
-* dc02: 10.0.17.73
+* dc01: 172.16.1.12
+* dc02: 172.16.1.13
 * Subnet: 255.255.255.0
