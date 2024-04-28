@@ -8,3 +8,11 @@
 
 **Steps on MGMT01**
 * Join it to yourname.local by making DNS the AD IP address
+
+**Creation of Domain Admin User**
+
+AdminForUs
+Standard Login Password (Same as Champuser)
+
+
+
