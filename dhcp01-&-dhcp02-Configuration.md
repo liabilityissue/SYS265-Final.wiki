@@ -15,3 +15,5 @@ Config - Address: 172.16.1.11/24
 	Gateway: 172.16.1.2
 
 DHCP Setup - 
+
+DHCP Troubleshooting - Unable to ping to google via either DHCP.
